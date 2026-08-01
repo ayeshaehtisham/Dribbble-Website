@@ -53,4 +53,4 @@ Dribbble Website Clone/
    ```
 
 3. **Open the project:**
-   Simply double-click index.html or open it with Live Server in VS Code.  
+   - Simply double-click index.html or open it with Live Server in VS Code.  
