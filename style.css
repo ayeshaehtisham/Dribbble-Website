@@ -28,6 +28,7 @@ footer {
 .color-cycle{
     animation: color-cycle 32s linear infinite;
 }
+
 @keyframes color-cycle{
     0% {
         background-color: #ffda79;
@@ -45,6 +46,7 @@ footer {
         background-color: #ffda79;
     }
 }
+
 .section-2 {
     background-color: #ffda79;
     height: 95vh;
@@ -75,7 +77,6 @@ footer {
     font-family: "Source Serif 4", serif !important;
 }
 
-
 .slider {
     overflow: hidden;
     display: flex;
@@ -93,7 +94,6 @@ footer {
 
 header .slider .slider-container img,
 header .slider .slider-container video {
-
     height: 340px;
     width: 273px;
     object-fit: cover;
